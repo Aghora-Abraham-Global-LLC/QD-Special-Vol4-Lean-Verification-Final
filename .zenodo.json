@@ -1,0 +1,34 @@
+{
+  "title": "Quantum Dilaton Special Series Vol. IV - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "description": "Mathlib-free Lean 4.36.0 / Lake 5.0.0 (QdVol4Core + QdVol4Audit) standalone formal verification archive (25/25 KERNEL_ONLY theorems, 0 sorry, 0 native_decide) for Quantum Dilaton Special Series Vol. IV (10.5281/zenodo.24775584 | SW 10.5281/zenodo.24780013).",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC, Albuquerque, NM, USA"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Formal Verification",
+    "Lindblad",
+    "GKSL",
+    "Bell-CHSH",
+    "Random Matrix Theory",
+    "Krylov Complexity",
+    "Quantum Dilaton"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24775584",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24780013",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

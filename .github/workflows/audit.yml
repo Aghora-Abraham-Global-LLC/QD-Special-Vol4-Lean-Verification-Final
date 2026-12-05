@@ -1,0 +1,24 @@
+name: Lean 4.36.0 Formal Audit (Vol. IV)
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Detect repository object hash format
+        run: |
+          if [ ${#GITHUB_SHA} -eq 64 ]; then
+            echo "GIT_DEFAULT_HASH=sha256" >> "$GITHUB_ENV"
+          else
+            echo "GIT_DEFAULT_HASH=sha1" >> "$GITHUB_ENV"
+          fi
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build and Audit
+        run: lake build && lake exe qd_vol4_audit

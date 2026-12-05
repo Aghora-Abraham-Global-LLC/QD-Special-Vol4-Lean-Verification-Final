@@ -1,0 +1,12 @@
+name = "qd-special-vol4-lean"
+version = "1.0.0"
+defaultTargets = ["QdVol4Core", "qd_vol4_audit"]
+
+[[lean_lib]]
+name = "QdVol4Core"
+globs = ["QdVol4Core.*"]
+
+[[lean_exe]]
+name = "qd_vol4_audit"
+root = "QdVol4Audit"
+supportInterpreter = true
